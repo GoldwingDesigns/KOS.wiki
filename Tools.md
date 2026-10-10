@@ -1,0 +1,3 @@
+- **`minify.sh` / `minifier.py`:** Rebuild the compact copies in `boot/`, `lex/` and `lib/` from `source/`. `minify.sh` passes a list of global names so the minifier won't rename them. Run `python minifier.py --help` for its options.
+- **`scan_solver_3.py`:** A standalone Python tool by Benedict Thompson (MIT license). It finds the fastest orbit for a complete SCANsat surface scan, and isn't used by the kOS code.
+- **`sunang.ks`:** A debug script that draws the sun, body and orbit vectors on screen and shows the angles used by `orbit sun angle`.
